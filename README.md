@@ -55,8 +55,8 @@ A modern, responsive e-commerce web application built with vanilla HTML, CSS, an
 
 ```
 Final_Project/scripts/
-├── index.html          # Login page
-├── register.html       # Registration page
+├── index.html         # Login page
+├── register.html      # Registration page
 ├── home.html          # Product catalog page
 ├── product.html       # Product details page
 ├── index.js           # Main JavaScript logic
@@ -142,22 +142,22 @@ Final_Project/scripts/
 
 ```
 ┌─ Halem Store ────────────────┐
-│  ┌───────────────────────────┐│
-│  │   [Product Slider Image]   ││
-│  └───────────────────────────┘│
-│                               │
-│  ┌─────┐ ┌─────┐ ┌─────┐    │
-│  │ Img │ │ Img │ │ Img │    │
-│  │Name │ │Name │ │Name │    │
-│  └─────┘ └─────┘ └─────┘    │
-│  ┌─────┐ ┌─────┐ ┌─────┐    │
-│  │ Img │ │ Img │ │ Img │    │
-│  │Name │ │Name │ │Name │    │
-│  └─────┘ └─────┘ └─────┘    │
-│  ┌─────┐ ┌─────┐ ┌─────┐    │
-│  │ Img │ │ Img │ │ Img │    │
-│  │Name │ │Name │ │Name │    │
-│  └─────┘ └─────┘ └─────┘    │
+│  ┌──────────────────────────┐│
+│  │   [Product Slider Image]  │
+│  └──────────────────────────┘│
+│                              │
+│  ┌─────┐ ┌─────┐ ┌─────┐     │
+│  │ Img │ │ Img │ │ Img │     │
+│  │Name │ │Name │ │Name │     │
+│  └─────┘ └─────┘ └─────┘     │
+│  ┌─────┐ ┌─────┐ ┌─────┐     │
+│  │ Img │ │ Img │ │ Img │     │
+│  │Name │ │Name │ │Name │     │
+│  └─────┘ └─────┘ └─────┘     │
+│  ┌─────┐ ┌─────┐ ┌─────┐     │
+│  │ Img │ │ Img │ │ Img │     │
+│  │Name │ │Name │ │Name │     │
+│  └─────┘ └─────┘ └─────┘     │
 └──────────────────────────────┘
 ```
 
@@ -173,9 +173,9 @@ Final_Project/scripts/
 - Amazon-style layout
 
 ```
-┌─────────────────────────────────────────────┐
-│ < Halem Store                               │
-├─────────────────────────────────────────────┤
+┌────────────────────────────────────────────┐
+│ < Halem Store                              │
+├────────────────────────────────────────────┤
 │ ┌──────────────┐   ┌──────────────────────┐│
 │ │              │   │ Product Title        ││
 │ │              │   │ Category: men's...   ││
@@ -184,7 +184,7 @@ Final_Project/scripts/
 │ │              │   │ Description: Lorem.. ││
 │ │              │   │                      ││
 │ └──────────────┘   └──────────────────────┘│
-└─────────────────────────────────────────────┘
+└────────────────────────────────────────────┘
 ```
 
 ---
